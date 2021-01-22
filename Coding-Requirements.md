@@ -1,4 +1,4 @@
-# RELIABILITY ISSUES
+# Reliability Issues
 
 1. Closures executed asynchronously (such as in network calls) must always use [weak self]. Failing to do so may result in crashes if the view controller is dismissed and the closure is executed later.
 
@@ -8,7 +8,7 @@
 
 1. A pattern that I've found in your coding is to completely disregard errors. This cause bad user experience, because the user will never know that an operation failed - it might ok to not provide a reason, but the user deserves at least a generic "Sorry, an error occurred. Please try again later.".
 
-# STYLING/READIBILITY/MAINTAINABILITY ISSUES
+# Styling, Readibility and Maintainability Issues
 
 1. Avoid code nesting when you can achieve the same result using a guard statement or an if with optional binding and early exit. The code is a lot easier to read if it's top to bottom rather than left to right.
 
